@@ -1,32 +1,32 @@
 {
-  "lastRun": "2026-12-05T04:17:27.039Z",
-  "lastBlock": 19754680,
+  "lastRun": "2026-12-05T13:30:21.920Z",
+  "lastBlock": 19819028,
   "stats": {
-    "blocks": "19754680",
-    "addresses": "28689",
-    "transactions": "2589610"
+    "blocks": "19819028",
+    "addresses": "28744",
+    "transactions": "2613907"
   },
   "usdtSupply": "4124563809309",
   "pbSupply": "38221300749431922881987472",
-  "fecSupply": "129896301880",
+  "fecSupply": "129929415876",
   "tokens": {
     "0x383c65b4f4f74a1c722c65b52dadeaa6c21e8a47": {
       "symbol": "FEC",
       "decimals": "4",
-      "supply": "129896301880",
-      "holders": "12094"
+      "supply": "129929415876",
+      "holders": "12100"
     },
     "0xcd9b3dafc6ba89eac2f8e9ba9774f97cbc0dc6fc": {
       "symbol": "PB",
       "decimals": "18",
       "supply": "38221300749431922881987472",
-      "holders": "11279"
+      "holders": "11277"
     },
     "0x454da3b0ce6798ca80c3742d119c2e52b1e37a1e": {
       "symbol": "SIP",
       "decimals": "8",
-      "supply": "175374665977789556",
-      "holders": "8674"
+      "supply": "175757665477789552",
+      "holders": "8758"
     },
     "0x8378c6e49cf01d59e532835c66caf0550edbeef8": {
       "symbol": "USDT",
@@ -37,20 +37,20 @@
     "0x031f6a743b14921a4d9b40af076b00a12fca6ab3": {
       "symbol": "WIS",
       "decimals": null,
-      "supply": "75011",
-      "holders": "1001"
+      "supply": "75583",
+      "holders": "1006"
     },
     "0xfec4948923234254efa4d1182d265eca29ed5f84": {
       "symbol": "YTKJQQT",
       "decimals": "18",
       "supply": "10000000000000000000000000000",
-      "holders": "117"
+      "holders": "118"
     },
     "0x20124aabc024cf23666a0446c227c84cc37000a8": {
       "symbol": "SYT",
       "decimals": "18",
       "supply": "1000199999999000000000000000000",
-      "holders": "80"
+      "holders": "82"
     },
     "0xa77269f5a649e5def9dd969b995064b146679e94": {
       "symbol": "YTKJ",
@@ -298,10 +298,10 @@
       "id": "0x0adaaf17b2e06a490fd271ae87b387bce707eae4b81feb2836b89d4c0c92dfd0",
       "t0": "SUP",
       "t1": "USDT",
-      "price": 2.076548186471512,
-      "change24h": 0.005905681889190303,
-      "tvl": 770341.170816,
-      "vol24": 9945.219485624904
+      "price": 2.0511060346066974,
+      "change24h": 0.0020947490463883063,
+      "tvl": 765607.4640319999,
+      "vol24": 12130.321011537762
     },
     "0x8176b5506e5b380b789b1e4124ed089941c015ae077d531c634847de304fb10e": {
       "id": "0x8176b5506e5b380b789b1e4124ed089941c015ae077d531c634847de304fb10e",
@@ -325,19 +325,19 @@
       "id": "0xc7c5f45182324c9800ef0e4fce65b5cbcdb398659e93d57c416baa7ddcb67905",
       "t0": "SUP",
       "t1": "PB",
-      "price": 46.43303883050297,
-      "change24h": 0.000011576054523004947,
-      "tvl": 26951.53029176363,
-      "vol24": 342.7331241277575
+      "price": 45.735590607474656,
+      "change24h": 0.003892616477554589,
+      "tvl": 26669.86695851751,
+      "vol24": 1047.4853702227906
     },
     "0xf283a61507434153579f8837f3a0ac12940df779df71a65919e53a35fda0f60d": {
       "id": "0xf283a61507434153579f8837f3a0ac12940df779df71a65919e53a35fda0f60d",
       "t0": "USDT",
       "t1": "PB",
-      "price": 21.90672840020611,
-      "change24h": -0.006764615122847345,
-      "tvl": 231360.871268,
-      "vol24": 10211.613304705003
+      "price": 22.095921029143458,
+      "change24h": -0.0003898524401793219,
+      "tvl": 230368.247522,
+      "vol24": 10518.43161217531
     },
     "0x22fa2463dc951ed6995bad09cf2b59ecab2e3ae57be095c7485a5e164fd76238": {
       "id": "0x22fa2463dc951ed6995bad09cf2b59ecab2e3ae57be095c7485a5e164fd76238",
@@ -352,8 +352,8 @@
       "id": "0x34370f8dced8f2e5188b5fd9e52c51dec149fb5575008739a53f2bc48be31718",
       "t0": "SUP",
       "t1": "SYT",
-      "price": 99014993,
-      "change24h": 0,
+      "price": 1e-17,
+      "change24h": -1,
       "tvl": null,
       "vol24": null
     },
@@ -370,10 +370,10 @@
       "id": "0xd696c2bc405763bcf78a03b7b8f20009f3957fa8e5acb64f0a3cec97dcebd03c",
       "t0": "SUP",
       "t1": "YTKJQQT",
-      "price": 1045.9551958524523,
-      "change24h": 0.007538564928845337,
-      "tvl": 2059.7226206467185,
-      "vol24": 8.032486437090174
+      "price": 816.608676279805,
+      "change24h": -0.21926992712697432,
+      "tvl": 2302.525154513769,
+      "vol24": 135.37299828403854
     },
     "0x89de2c4b0e2c1ad0398c2248a54320c7e284de835443edf0538088cd7f0eb965": {
       "id": "0x89de2c4b0e2c1ad0398c2248a54320c7e284de835443edf0538088cd7f0eb965",
@@ -390,8 +390,8 @@
       "address": "0x454da3B0Ce6798Ca80C3742D119C2e52b1e37A1E",
       "name": "SIP",
       "decimals": "8",
-      "supply": "175374665977789556",
-      "holders": "8674",
+      "supply": "175757665477789552",
+      "holders": "8758",
       "owner": "0xd61e8cb21b25854b97e24d691c0c2978cb0a8df1",
       "pool": null
     },
@@ -460,8 +460,8 @@
     "0xdaeb5dd9019e7bd487a89880cc7b3d2cd5b67ae9"
   ],
   "balances": {
-    "v3Bridge": "1769021230000",
-    "router": "522641834697",
+    "v3Bridge": "1772066430000",
+    "router": "519801704809",
     "pbMinter": "7077438407",
     "oldBridgeAdmin": "0",
     "oldBridge8725": "11452540000",
@@ -503,29 +503,14 @@
   ],
   "native": {
     "userE28": "224733118006846347651",
-    "stakeEOA": "148643300000000000000000",
-    "stakePoolEb83": "508573138618521724573563",
-    "rewardEf6A": "3311242412382235562880",
+    "stakeEOA": "148935300000000000000000",
+    "stakePoolEb83": "506762865373751724573564",
+    "rewardEf6A": "3284607333971235562880",
     "whale1f4e": "5000999489125000000000",
     "pbOtc6581": "3016340156372319781066",
     "whale883B": "6659303866266341280561",
     "whale2A26": "181132396690789519",
     "whale0c70": "2915712642945748518576"
   },
-  "largeTransfers": [
-    {
-      "hash": "0x239c9355001beceef7b19deaff14b610964647811002493a95cbef3136faf7f7",
-      "timestamp": "2026-12-05T02:44:19.000000Z",
-      "value": "11071084606",
-      "from": "0xaEE656c87a1C6C7Dba4424AED66749628ddCF758",
-      "to": "0xc0B5A26a2FAA739cD30865C3c43cBa5e0049E2fe"
-    },
-    {
-      "hash": "0x035cf446a06f1fa4457a721c62e254bb9e68dd9105fbc3bcd57305d3da5c94dd",
-      "timestamp": "2026-12-04T17:51:16.000000Z",
-      "value": "6178478162",
-      "from": "0x2Cfc4112D210fe76BFEa1cD5a6e3Ce1729f1306B",
-      "to": "0xaEE656c87a1C6C7Dba4424AED66749628ddCF758"
-    }
-  ]
+  "largeTransfers": []
 }
