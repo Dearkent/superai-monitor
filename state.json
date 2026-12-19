@@ -1,32 +1,32 @@
 {
-  "lastRun": "2026-12-19T17:34:49.549Z",
-  "lastBlock": 22544658,
+  "lastRun": "2026-12-19T20:30:28.923Z",
+  "lastBlock": 22576853,
   "stats": {
-    "blocks": "22544658",
+    "blocks": "22576853",
     "addresses": "29838",
-    "transactions": "3624530"
+    "transactions": "3628584"
   },
   "usdtSupply": "4124563809309",
   "pbSupply": "38221300749431922881987472",
-  "fecSupply": "124427215047",
+  "fecSupply": "124427497847",
   "tokens": {
     "0xcd9b3dafc6ba89eac2f8e9ba9774f97cbc0dc6fc": {
       "symbol": "PB",
       "decimals": "18",
       "supply": "38221300749431922881987472",
-      "holders": "12118"
+      "holders": "12121"
     },
     "0x383c65b4f4f74a1c722c65b52dadeaa6c21e8a47": {
       "symbol": "FEC",
       "decimals": "4",
-      "supply": "124427215047",
+      "supply": "124427497847",
       "holders": "12110"
     },
     "0x454da3b0ce6798ca80c3742d119c2e52b1e37a1e": {
       "symbol": "SIP",
       "decimals": "8",
-      "supply": "180291372899789519",
-      "holders": "9628"
+      "supply": "180291946248789519",
+      "holders": "9631"
     },
     "0x8378c6e49cf01d59e532835c66caf0550edbeef8": {
       "symbol": "USDT",
@@ -37,7 +37,7 @@
     "0x031f6a743b14921a4d9b40af076b00a12fca6ab3": {
       "symbol": "WIS",
       "decimals": null,
-      "supply": "88658",
+      "supply": "88667",
       "holders": "1085"
     },
     "0xfec4948923234254efa4d1182d265eca29ed5f84": {
@@ -335,9 +335,9 @@
       "t0": "USDT",
       "t1": "PB",
       "price": 26.627345062146844,
-      "change24h": -0.040174502918597,
+      "change24h": -0.049492852141642764,
       "tvl": 178809.10680399998,
-      "vol24": 23594.27268098411
+      "vol24": 23143.60814901547
     },
     "0x22fa2463dc951ed6995bad09cf2b59ecab2e3ae57be095c7485a5e164fd76238": {
       "id": "0x22fa2463dc951ed6995bad09cf2b59ecab2e3ae57be095c7485a5e164fd76238",
@@ -399,8 +399,8 @@
       "address": "0x454da3B0Ce6798Ca80C3742D119C2e52b1e37A1E",
       "name": "SIP",
       "decimals": "8",
-      "supply": "180291372899789519",
-      "holders": "9628",
+      "supply": "180291946248789519",
+      "holders": "9631",
       "owner": "0xd61e8cb21b25854b97e24d691c0c2978cb0a8df1",
       "pool": null
     },
@@ -513,8 +513,8 @@
   "native": {
     "userE28": "4709423220505661190",
     "stakeEOA": "162979300000000000000000",
-    "stakePoolEb83": "481152763683957724573567",
-    "rewardEf6A": "849982169643357997440",
+    "stakePoolEb83": "481152763518417724573567",
+    "rewardEf6A": "848550262643357997440",
     "whale1f4e": "5023728785481000000000",
     "pbOtc6581": "1006342861823701693735",
     "whale883B": "6685048218480098707746",
